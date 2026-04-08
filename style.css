@@ -1,0 +1,79 @@
+body{
+    background-image: url(key.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    font-size: roboto;
+    padding: 0;
+    margin: 0;
+}
+
+.navbar{
+    display: flex;
+    list-style: none;
+    padding: 0 40rem;
+}
+
+.navbar ul{
+    display: flex;
+    list-style: none;
+}
+
+.navbar li{
+    padding: 10px;
+    font-weight: 500;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+section{
+    text-align: center;
+    padding: 30px;
+}
+
+.home{
+    background: #f4f4f4;
+}
+
+.work ul{
+    list-style: none;
+}
+
+.hero input{
+    background-color: transparent;
+    color: white;
+}
+
+.hero textarea{
+    width: 25%;
+    padding: 10px;
+    margin: 10px 0;
+    background-color: transparent;
+    color: white;
+}
+
+.but{
+   text-align: center;
+   background-color: transparent;
+   border: 1px solid white;
+   border-radius: 20px;
+   width: 110px;
+   height: 40px;
+   color: white;
+}
+
+.hero{
+    display: flex;
+}
+
+.hero h3{
+    padding: 7px;
+}
+
+.hero p{
+    display: flex;
+    padding: 10px;
+}
+
+
+
